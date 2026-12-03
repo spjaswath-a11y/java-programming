@@ -1,0 +1,12 @@
+import java.util.Scanner;
+
+class Main {
+    public static void main(String[] args) {
+        
+        Scanner sc=new Scanner(System.in);
+        System.out.println("enter the two_fractional_number:");
+        double number=sc.nextDouble();
+        System.out.printf("two_fractional_number is:%.2f%n",number );
+        
+    }
+} 
